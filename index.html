@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Crypto Computing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+<nav class="navbar">
+    <h1>Crypto Computing</h1>
+    <ul>
+        <li><a href="#" onclick="showSection('home')">Home</a></li>
+        <li><a href="#" onclick="showSection('conversion')">Conversions</a></li>
+        <li><a href="#" onclick="showSection('arithmetic')">Arithmetic</a></li>
+        <li><a href="#" onclick="showSection('logic')">Logic Gates</a></li>
+        <li><a href="#" onclick="showSection('crypto')">Encrypt / Decrypt</a></li>
+    </ul>
+</nav>
+<section id="home" class="card">
+    <h2>Welcome</h2>
+    <p>
+        This Web app is for calculating, Encrypting/Decrypting codes And to find the output of given logic gates.
+        <br><br>
+    </p>
+</section>
+<section id="conversion" class="card hidden">
+    <h2>Number System Conversion</h2>
+    <input type="text" id="convInput" placeholder="Enter Number">
+    <select id="convType">
+        <option value="b2d">Binary → Decimal</option>
+        <option value="d2b">Decimal → Binary</option>
+        <option value="b2h">Binary → Hexadecimal</option>
+        <option value="b2o">Binary → Octal</option>
+    </select>
+    <button onclick="convert()">Calculate</button>
+    <p id="convOutput"></p>
+</section>
+<section id="arithmetic" class="card hidden">
+    <h2>Arithmetic Calculation</h2>
+
+    <label>Number System:</label>
+    <select id="numSystem">
+        <option value="2">Binary</option>
+        <option value="8">Octal</option>
+        <option value="10" selected>Decimal</option>
+        <option value="16">Hexadecimal</option>
+    </select>
+
+    <input type="text" id="num1" placeholder="Number 1">
+    <input type="text" id="num2" placeholder="Number 2">
+
+    <select id="op">
+        <option value="+">Add</option>
+        <option value="-">Subtract</option>
+        <option value="*">Multiply</option>
+        <option value="/">Divide</option>
+    </select>
+
+    <button onclick="calculate()">calculate</button>
+
+    <p id="arithOutput"></p>
+</section>
+<section id="logic" class="card hidden">
+    <h2>Logic Gates</h2>
+    <input type="number" id="a" placeholder="Input A (0/1)">
+    <input type="number" id="b" placeholder="Input B (0/1)">
+    <select id="gate">
+        <option value="AND">AND</option>
+        <option value="OR">OR</option>
+        <option value="XOR">XOR</option>
+        <option value="NOT">NOT (A)</option>
+    </select>
+    <button onclick="logicGate()">Calculate</button>
+    <p id="logicOutput"></p>
+</section>
+<section id="crypto" class="card hidden">
+    <h2>Encryption / Decryption (Caesar Cipher)</h2>
+    <input type="text" id="text" placeholder="Enter Text">
+    <input type="number" id="key" placeholder="Key">
+    <select id="mode">
+        <option value="enc">Encrypt</option>
+        <option value="dec">Decrypt</option>
+    </select>
+    <button onclick="cipher()">Calculate</button>
+    <p id="cryptoOutput"></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
